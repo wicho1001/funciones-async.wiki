@@ -1,8 +1,13 @@
 ## Pagina de prueba ##
 Esto es un texto normal 
+
+
 **En negritas**
+
 ~~tachado~~
+
 **_junto_**
+
 Esto es una lista : 
   * puntito
   1. numero
