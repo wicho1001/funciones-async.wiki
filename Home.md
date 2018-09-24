@@ -5,4 +5,4 @@ _subrayado_
 **_junto_**
 Esto es una lista : 
   * puntito
-  0. numero
+  1 numero
