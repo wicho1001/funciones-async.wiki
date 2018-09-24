@@ -4,5 +4,5 @@ Esto es un texto normal
 _subrayado_
 **_junto_**
 Esto es una lista : 
-  ...* puntito..
+...  * puntito ..
   1 numero
