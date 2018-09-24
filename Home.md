@@ -7,4 +7,4 @@ Esto es una lista :
   * puntito
   1. numero
   2. otro numero
-   esto es un texto  
+...esto es un texto..  
